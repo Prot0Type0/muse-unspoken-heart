@@ -1,0 +1,12 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "muse-unspoken-heart"
+version = "0.1.0"
+description = "Japanese-first bilingual (ja/zh) affect and desire state engine skill for Muse without lifecycle hooks"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+keywords = ["muse", "agent", "skill", "emotion", "affect", "desire", "state-machine", "japanese"]
